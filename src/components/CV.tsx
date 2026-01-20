@@ -31,10 +31,10 @@ const CV = () => {
             </div>
           </header>
 
-          {/* Content */}
+          {/* Content - Main Panel */}
           <div className="px-6 sm:px-8 py-5 sm:py-6 cv-content">
             
-            {/* Profile Summary */}
+            {/* Profile Summary - Top of Panel */}
             <section className="cv-section">
               <h2 className="cv-section-title">
                 <User className="w-4 h-4" />
@@ -48,14 +48,14 @@ const CV = () => {
               </p>
             </section>
 
-            {/* Two Column Layout */}
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6">
+            {/* Two Column Layout - Center Panel with BorderLayout style */}
+            <div className="flex flex-col md:flex-row gap-6 cv-main-panel">
               
-              {/* Left Column - Main Content */}
-              <div className="md:col-span-2 space-y-4">
+              {/* LEFT PANEL: Education, Technical Skills, Projects */}
+              <div className="flex-1 md:flex-[2] space-y-5 cv-left-panel">
                 
                 {/* Education */}
-                <section className="cv-section">
+                <section className="cv-section mb-0">
                   <h2 className="cv-section-title">
                     <GraduationCap className="w-4 h-4" />
                     Education
@@ -85,7 +85,7 @@ const CV = () => {
                 </section>
 
                 {/* Technical Skills */}
-                <section className="cv-section">
+                <section className="cv-section mb-0">
                   <h2 className="cv-section-title">
                     <Code className="w-4 h-4" />
                     Technical Skills
@@ -128,7 +128,7 @@ const CV = () => {
                 </section>
 
                 {/* Projects */}
-                <section className="cv-section">
+                <section className="cv-section mb-0">
                   <h2 className="cv-section-title">
                     <Briefcase className="w-4 h-4" />
                     Projects
@@ -142,11 +142,11 @@ const CV = () => {
 
               </div>
 
-              {/* Right Column - Sidebar */}
-              <div className="space-y-4">
+              {/* RIGHT PANEL: Design & Planning, Soft Skills, Looking For */}
+              <div className="md:flex-1 space-y-5 md:border-l md:border-border md:pl-6 cv-right-panel">
                 
                 {/* Design & Planning */}
-                <section className="cv-section">
+                <section className="cv-section mb-0">
                   <h2 className="cv-section-title">
                     <Lightbulb className="w-4 h-4" />
                     Design & Planning
@@ -168,7 +168,7 @@ const CV = () => {
                 </section>
 
                 {/* Soft Skills */}
-                <section className="cv-section">
+                <section className="cv-section mb-0">
                   <h2 className="cv-section-title">
                     <User className="w-4 h-4" />
                     Soft Skills
@@ -191,8 +191,8 @@ const CV = () => {
                   </ul>
                 </section>
 
-                {/* Availability */}
-                <section className="cv-section">
+                {/* Looking For */}
+                <section className="cv-section mb-0">
                   <h2 className="cv-section-title">
                     <Briefcase className="w-4 h-4" />
                     Looking For
@@ -208,20 +208,21 @@ const CV = () => {
 
               </div>
             </div>
-
-            {/* Career Objective */}
-            <section className="cv-section mt-4 pt-4 border-t border-border">
-              <h2 className="cv-section-title">
-                <Target className="w-4 h-4" />
-                Career Objective
-              </h2>
-              <p className="text-foreground/80 text-sm leading-relaxed">
-                To secure an entry-level, internship, or graduate position in Application Development 
-                where I can learn, grow, and contribute to real-world projects.
-              </p>
-            </section>
-
           </div>
+        </div>
+
+        {/* BOTTOM PANEL: Career Objective - Separate Panel */}
+        <div className="bg-card rounded-xl shadow-[var(--shadow-card)] border border-border mt-4 px-6 sm:px-8 py-5 cv-objective-panel">
+          <section>
+            <h2 className="cv-section-title">
+              <Target className="w-4 h-4" />
+              Career Objective
+            </h2>
+            <p className="text-foreground/80 text-sm leading-relaxed">
+              To secure an entry-level, internship, or graduate position in Application Development 
+              where I can learn, grow, and contribute to real-world projects.
+            </p>
+          </section>
         </div>
 
         {/* Footer - Print button */}
