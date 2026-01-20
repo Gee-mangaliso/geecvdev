@@ -138,17 +138,21 @@
   }
 }
 
-/* Print styles - preserve screen appearance */
+/* Print styles - preserve exact screen appearance */
 @media print {
   @page {
     size: A4;
-    margin: 1cm;
+    margin: 0;
   }
 
-  body {
-    background: hsl(210 20% 98%) !important;
+  * {
     -webkit-print-color-adjust: exact !important;
     print-color-adjust: exact !important;
+    color-adjust: exact !important;
+  }
+
+  html, body {
+    background: hsl(210 20% 98%) !important;
   }
 
   .no-print {
@@ -157,11 +161,37 @@
 
   .cv-container {
     max-width: 100% !important;
-    margin: 0 !important;
-    padding: 0 !important;
+    margin: 0 auto !important;
+    padding: 0.5cm !important;
   }
 
   .cv-card {
     box-shadow: none !important;
+    border-radius: 0.5rem !important;
+  }
+
+  /* Ensure header background prints */
+  .cv-header {
+    background: hsl(222 47% 20%) !important;
+    color: hsl(210 40% 98%) !important;
+  }
+
+  /* Ensure accent colors print */
+  .cv-section-title {
+    color: hsl(172 66% 40%) !important;
+  }
+
+  .skill-tag-accent {
+    background: hsl(172 66% 40% / 0.1) !important;
+    color: hsl(172 66% 40%) !important;
+  }
+
+  .skill-tag {
+    background: hsl(210 20% 96%) !important;
+  }
+
+  /* Accent dots */
+  .bg-accent {
+    background: hsl(172 66% 40%) !important;
   }
 }
