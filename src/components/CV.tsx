@@ -111,7 +111,7 @@ const CV = () => {
                     <div>
                       <p className="text-xs font-medium text-foreground/70 mb-1.5">Databases & Tools</p>
                       <div className="flex flex-wrap gap-1.5">
-                        {["MySQL", "Git", "GitHub"].map((skill) => (
+                        {["MySQL", "Git", "GitHub", "NetBeans", "IntelliJ IDEA"].map((skill) => (
                           <span key={skill} className="skill-tag-accent">{skill}</span>
                         ))}
                       </div>
