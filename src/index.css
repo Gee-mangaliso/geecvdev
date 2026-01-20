@@ -140,11 +140,74 @@
 
 /* Print styles */
 @media print {
+  @page {
+    size: A4;
+    margin: 0.5cm;
+  }
+
+  html, body {
+    width: 210mm;
+    height: 297mm;
+  }
+
   body {
     background: white !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
   }
-  
+
   .no-print {
     display: none !important;
+  }
+
+  .cv-container {
+    max-width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  .cv-card {
+    box-shadow: none !important;
+    border: none !important;
+    border-radius: 0 !important;
+  }
+
+  .cv-header {
+    padding: 0.5rem 1rem !important;
+  }
+
+  .cv-content {
+    padding: 0.5rem 1rem !important;
+  }
+
+  .cv-section {
+    margin-bottom: 0.35rem !important;
+  }
+
+  .cv-section-title {
+    margin-bottom: 0.2rem !important;
+    font-size: 0.65rem !important;
+  }
+
+  .skill-tag, .skill-tag-accent {
+    padding: 0.15rem 0.4rem !important;
+    font-size: 0.6rem !important;
+  }
+
+  p, li {
+    font-size: 0.7rem !important;
+    line-height: 1.3 !important;
+  }
+
+  h1 {
+    font-size: 1.25rem !important;
+  }
+
+  h2 {
+    font-size: 0.7rem !important;
+  }
+
+  h3 {
+    font-size: 0.75rem !important;
   }
 }

@@ -2,29 +2,29 @@ import { MapPin, Mail, Briefcase, GraduationCap, Code, Lightbulb, Target, User, 
 
 const CV = () => {
   return (
-    <div className="min-h-screen bg-background py-8 px-4 sm:py-12">
-      <div className="max-w-[850px] mx-auto">
+    <div className="min-h-screen bg-background py-8 px-4 sm:py-12 print:py-0 print:px-0 print:min-h-0">
+      <div className="max-w-[850px] mx-auto cv-container">
         {/* CV Container */}
-        <div className="bg-card rounded-xl shadow-[var(--shadow-card)] border border-border overflow-hidden">
+        <div className="bg-card rounded-xl shadow-[var(--shadow-card)] border border-border overflow-hidden cv-card">
           
           {/* Header */}
-          <header className="bg-primary text-primary-foreground px-6 sm:px-8 py-8">
-            <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4">
+          <header className="bg-primary text-primary-foreground px-6 sm:px-8 py-6 cv-header">
+            <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3">
               <div>
-                <h1 className="text-2xl sm:text-3xl font-bold tracking-tight mb-1">
+                <h1 className="text-2xl sm:text-3xl font-bold tracking-tight mb-0.5">
                   Snothando Mangaliso
                 </h1>
-                <p className="text-primary-foreground/80 text-lg font-medium">
+                <p className="text-primary-foreground/80 text-base font-medium">
                   Application Developer (Student)
                 </p>
               </div>
-              <div className="flex flex-col gap-1.5 text-sm text-primary-foreground/80">
+              <div className="flex flex-col gap-1 text-sm text-primary-foreground/80">
                 <div className="flex items-center gap-2">
-                  <MapPin className="w-4 h-4" />
+                  <MapPin className="w-3.5 h-3.5" />
                   <span>Cape Town, South Africa</span>
                 </div>
                 <div className="flex items-center gap-2">
-                  <Calendar className="w-4 h-4" />
+                  <Calendar className="w-3.5 h-3.5" />
                   <span>Open to opportunities</span>
                 </div>
               </div>
@@ -32,7 +32,7 @@ const CV = () => {
           </header>
 
           {/* Content */}
-          <div className="px-6 sm:px-8 py-6 sm:py-8">
+          <div className="px-6 sm:px-8 py-5 sm:py-6 cv-content">
             
             {/* Profile Summary */}
             <section className="cv-section">
@@ -49,10 +49,10 @@ const CV = () => {
             </section>
 
             {/* Two Column Layout */}
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6">
               
               {/* Left Column - Main Content */}
-              <div className="md:col-span-2 space-y-6">
+              <div className="md:col-span-2 space-y-4">
                 
                 {/* Education */}
                 <section className="cv-section">
@@ -143,7 +143,7 @@ const CV = () => {
               </div>
 
               {/* Right Column - Sidebar */}
-              <div className="space-y-6">
+              <div className="space-y-4">
                 
                 {/* Design & Planning */}
                 <section className="cv-section">
@@ -210,7 +210,7 @@ const CV = () => {
             </div>
 
             {/* Career Objective */}
-            <section className="cv-section mt-6 pt-6 border-t border-border">
+            <section className="cv-section mt-4 pt-4 border-t border-border">
               <h2 className="cv-section-title">
                 <Target className="w-4 h-4" />
                 Career Objective
