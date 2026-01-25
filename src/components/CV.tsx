@@ -21,7 +21,7 @@ const CV = () => {
               <div className="flex flex-col gap-1 text-sm text-primary-foreground/80">
                 <div className="flex items-center gap-2">
                   <Mail className="w-3.5 h-3.5" />
-                  <span>snothando.mangaliso@email.com</span>
+                  <span>mangalisosnothando@gmail.com</span>
                 </div>
                 <div className="flex items-center gap-2">
                   <MapPin className="w-3.5 h-3.5" />
