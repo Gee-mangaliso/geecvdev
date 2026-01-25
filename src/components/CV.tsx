@@ -20,6 +20,10 @@ const CV = () => {
               </div>
               <div className="flex flex-col gap-1 text-sm text-primary-foreground/80">
                 <div className="flex items-center gap-2">
+                  <Mail className="w-3.5 h-3.5" />
+                  <span>snothando.mangaliso@email.com</span>
+                </div>
+                <div className="flex items-center gap-2">
                   <MapPin className="w-3.5 h-3.5" />
                   <span>Cape Town, South Africa</span>
                 </div>
@@ -64,7 +68,7 @@ const CV = () => {
                     <h3 className="font-semibold text-foreground">
                       Diploma in Application Development
                     </h3>
-                    <p className="text-sm text-muted-foreground mb-3">In Progress</p>
+                    <p className="text-sm text-muted-foreground mb-3">In Progress (2024–2026)</p>
                     <div>
                       <p className="text-xs font-medium text-foreground/70 mb-2">Relevant Modules:</p>
                       <div className="flex flex-wrap gap-1.5">
