@@ -94,40 +94,27 @@ const CV = () => {
                     <Code className="w-4 h-4" />
                     Technical Skills
                   </h2>
-                  <div className="space-y-3">
-                    <div>
-                      <p className="text-xs font-medium text-foreground/70 mb-1.5">Programming Languages</p>
-                      <div className="flex flex-wrap gap-1.5">
-                        {["Java", "Python", "JavaScript"].map((skill) => (
-                          <span key={skill} className="skill-tag-accent">{skill}</span>
-                        ))}
-                        <span className="text-xs text-muted-foreground self-center ml-1">(basic to intermediate)</span>
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-2">
+                    {[
+                      { label: "Programming Languages", skills: ["Java", "Python", "JavaScript"], note: "(basic to intermediate)" },
+                      { label: "Frameworks", skills: ["Laravel", "Spring Boot", "React", "Express"] },
+                      { label: "Web Technologies", skills: ["HTML", "CSS", "JavaScript"] },
+                      { label: "Databases", skills: ["MySQL", "SQLite", "PostgreSQL"] },
+                      { label: "Testing", skills: ["Unit Testing"] },
+                      { label: "IDE Tools", skills: ["NetBeans", "IntelliJ IDEA"] },
+                      { label: "Version Control Tools", skills: ["Git", "GitHub"] },
+                      { label: "Concepts", skills: ["Object-Oriented Programming", "Data Structures"], neutral: true },
+                    ].map(({ label, skills, note, neutral }) => (
+                      <div key={label} className="min-w-0">
+                        <p className="text-xs font-medium text-foreground/70 mb-1.5">{label}</p>
+                        <div className="flex flex-wrap gap-1.5">
+                          {skills.map((skill) => (
+                            <span key={skill} className={neutral ? "skill-tag" : "skill-tag-accent"}>{skill}</span>
+                          ))}
+                          {note && <span className="text-xs text-muted-foreground self-center ml-1">{note}</span>}
+                        </div>
                       </div>
-                    </div>
-                    <div>
-                      <p className="text-xs font-medium text-foreground/70 mb-1.5">Web Technologies</p>
-                      <div className="flex flex-wrap gap-1.5">
-                        {["HTML", "CSS", "JavaScript"].map((skill) => (
-                          <span key={skill} className="skill-tag-accent">{skill}</span>
-                        ))}
-                      </div>
-                    </div>
-                    <div>
-                      <p className="text-xs font-medium text-foreground/70 mb-1.5">Databases & Tools</p>
-                      <div className="flex flex-wrap gap-1.5">
-                        {["MySQL", "Git", "GitHub", "NetBeans", "IntelliJ IDEA"].map((skill) => (
-                          <span key={skill} className="skill-tag-accent">{skill}</span>
-                        ))}
-                      </div>
-                    </div>
-                    <div>
-                      <p className="text-xs font-medium text-foreground/70 mb-1.5">Concepts</p>
-                      <div className="flex flex-wrap gap-1.5">
-                        {["Object-Oriented Programming", "Data Structures"].map((skill) => (
-                          <span key={skill} className="skill-tag">{skill}</span>
-                        ))}
-                      </div>
-                    </div>
+                    ))}
                   </div>
                 </section>
 
