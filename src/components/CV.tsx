@@ -68,9 +68,9 @@ const CV = () => {
                     <h3 className="font-semibold text-foreground">
                       Diploma in Application Development
                     </h3>
-                    <p className="text-sm text-muted-foreground mb-3">In Progress (2024–2026)</p>
+                    <p className="text-sm text-muted-foreground mb-3">Completed (2024–2026)</p>
                     <div>
-                      <p className="text-xs font-medium text-foreground/70 mb-2">Relevant Modules:</p>
+                      <p className="text-xs font-semibold text-foreground/70 mb-2">Relevant Modules:</p>
                       <div className="flex flex-wrap gap-1.5">
                         {[
                           "Application Development Foundation",
@@ -94,7 +94,7 @@ const CV = () => {
                     <Code className="w-4 h-4" />
                     Technical Skills
                   </h2>
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-2">
+                  <div className="flex flex-col gap-2 cv-skill-groups">
                     {[
                       { label: "Programming Languages", skills: ["Java", "Python", "JavaScript"], note: "(basic to intermediate)" },
                       { label: "Frameworks", skills: ["Laravel", "Spring Boot", "React", "Express"] },
@@ -105,8 +105,8 @@ const CV = () => {
                       { label: "Version Control Tools", skills: ["Git", "GitHub"] },
                       { label: "Concepts", skills: ["Object-Oriented Programming", "Data Structures"], neutral: true },
                     ].map(({ label, skills, note, neutral }) => (
-                      <div key={label} className="min-w-0">
-                        <p className="text-xs font-medium text-foreground/70 mb-1.5">{label}</p>
+                      <div key={label} className="min-w-0 cv-skill-group">
+                        <p className="text-xs font-semibold text-foreground/70 mb-1.5 cv-skill-group-label">{label}</p>
                         <div className="flex flex-wrap gap-1.5">
                           {skills.map((skill) => (
                             <span key={skill} className={neutral ? "skill-tag" : "skill-tag-accent"}>{skill}</span>

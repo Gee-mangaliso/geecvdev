@@ -201,6 +201,23 @@
     color: hsl(172 66% 40%) !important;
   }
 
+  .cv-skill-groups {
+    gap: 2px !important;
+  }
+
+  .cv-skill-group-label {
+    font-size: 9px !important;
+    line-height: 1.1 !important;
+    margin-bottom: 2px !important;
+  }
+
+  .cv-skill-groups .skill-tag,
+  .cv-skill-groups .skill-tag-accent {
+    font-size: 9px !important;
+    line-height: 1.15 !important;
+    padding: 1px 5px !important;
+  }
+
   .skill-tag-accent {
     background: hsl(172 66% 40% / 0.1) !important;
     color: hsl(172 66% 40%) !important;
